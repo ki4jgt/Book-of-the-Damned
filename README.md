@@ -130,7 +130,7 @@ Three Immutable attributes are often given to God. These are: omnipotence, omnip
 - In a universe made entirely of lies, where up is down and down is up, Truth can quickly be determined. Truth is omnipresent.
 - Newton's Third Law of Motion states that, "for every action, there is an equal and opposite reaction." Assuming this to be true, one truth always leads to another. Meaning every truth is entirely contained within every other. Truth is omniscient.
 
-We give Truth the identity of God to compartmentalize the cognitive dissonance (discomfort encountered by the brain when what is expected doesn't meet what is) it imposes upon us.
+We give Truth the identity of God to compartmentalize the cognitive dissonance (discomfort encountered by the brain when what is expected doesn't meet what is) it imposes upon us. God serves as the conduit between Truth and the self.
 
 Further, if for every action, there is an equal and opposite reaction, then the entirety of the universe pushes your foot into the sand, and leaves a print. And that push affirms a counter universe with all the potentials of this one. The energy expelled by putting your foot in the sand doesn't just disappear. Energy cannot be created nor destroyed. The place where those two universes meet solidifies them both into existence.
 
@@ -180,171 +180,169 @@ In this way, Truth and youself are equal to all things around you. There is no p
 
 # The Solitudes
 
-1. Hear the song of Truth as it sings all around you.
-1. Heart is Truth reflected into your being by eons of pressure and trials.
-2. Be weary of those who demonize the heart.
-2. To hear the heart, one must know it.
-4. Truth is not forceful; neither is its tiny voice.
-5. Heart isn't momentary reaction, but the smallest voice within. It is witt; it is gut. It is experience, stripped and laid bare.
-6. Though it is tiny, it has already won every battle.
-7. Truth doesn't offer forgiveness; it offers growth. Growth creates Love. And Love offers forgiveness. Giving no Love, Love is fully present.
-8. You die at sunset. Who will you be tomorrow?
-9. You are where you are; you either can or you can't.
-10. You can either embrace what you are, or fear it; either way, it's what you are. What Truth has given you.
-10. Sin is action; not thought.
-11. You are not broken; only a healthy mind in trying circumstance. 
-12. There's no shame in failure; it's part of the journey.
-13. You are not lost: Find yourself here, and breathe.
-12. Humble yourself in Truth; Know what it gives you.
-13. A lie can run circles around the Truth, but will run itself ragged before changing a single line.
-14. Though my enemies may abound, I take refuge in Truth.
-15. When my greatest stumbling block is how, Truth has already made a way.
-15. When the world around me is irredeemable, I am a righteous man.
-17. My voice, mind, and the Truth are my strongest weapons.
-16. Even in the depths of Hell, Truth is there.
-16. In a universe of lies, Truth quickly becomes apparent.
-17. A tiny spark is enough, as every point contains the whole.
-18. Truth manifests in all forms; you are obstructed in as many ways as you are privy.
-19. The difference between lie and fantasy is that while lie seeks destruction, fantasy seeks potential.
-19. The truth you do not understand is no less truth. Don't settle for the Lie.
-20. Kindness and responsibility require more strength than brutality and neglect.
-20. To whom much is given, much is required; it is the responsibility of the strong to protect the weak. All are Truth.
-21. Ownership is an illusion: You're born with nothing; you die with nothing. Truth lends itself to your care as you lend yourself to its. And it's all you have.
-22. Truth doesn't even own itself.
-23. The King is nothing without his subjects; The subjects are defenseless without their king. Each part equally serves the whole. A true leader understands this.
-24. All things around you, being Truth, have consciousness, because you, being Truth, have consciousness.
-25. All things around you, being Truth, are vested with the full power of Truth.
-26. Treat your tools with respect, and they will respect you.
-27. Be mindful of the food you eat; your body is the tool you use the most.
-28. Do not identify as a helper; the man who does will eventually imprison his charges in their own misery to find his own worth. Instead, seek Truth, integrity, and responsibility.
-29. The goal is understanding, which is difficult for those incentivized not to.
-30. It is far more difficult to keep someone prisoner than for the prisoner to escape his cell.
-29. Squeeky wheels may get grease, but clanging cymbals are soon silenced.
-29. The worst atrocities are committed by people looking to help; If you can't put yourself in someone else's shoes, you don't know what they truly want or need.
-30. What you do not reconcile, you pass on; commune with your heart.
-31. The master doesn't outgrow basic truths; he finds ways to apply them in broader contexts: Graduating from caring for a pet, to caring for a family.
-30. The Master follows consistent small steps, while the student haphazardly moves by leaps and bounds to cover his loses; the grandmaster is both at once.
-31. Prepare your children for a world without you; you cannot shield them from Truth. Love them. Raise them.
-32. Pointing a finger at others leaves 3 more pointed back in your direction.
-33. There's always someone better than you.
-34. Any man who claims to speak for the Truth is a liar; and all liars speak Truth.
-35. The Lie isn't trouble or hardship; it is the absense of Truth.
-35. The Lie says, "Truth doesn't exist." When confronted, it claims to always have been. The Lie is just as old as the Truth -- it is Truth. But it is also the Lie.
-36. The Lie is its own undoing.
-37. No matter how much you fight, Truth always emerges.
-38. You shall know Truth by its ring.
-39. The past forms the present; the future shapes the past. All is Truth.
-40. A fair trade comes at a loss to both sides: A trader values what they're getting more than what they're losing.
-41. Apologize for your transgressions against others and make appropriate restitution at your loss.
-42. I am that I am, a reverberation of the I Am. A child of providence. A child of possible. I am the living Truth.
-43. Truth is Truth: It is good. It is evil. It is everything in-between and beyond it.
-43. All Truth can be immitated, but never truly replaced.
-44. This path is for you alone; it is yours to follow, and yours to abandon.
-45. This text is words. It accomplishes nothing without a living heart.
-46. A living heart for a living Truth.
-46. If you haven't found your heart, you haven't found Truth: A heart wrapped in stone cannot stretch.
-48. Step into your pain and take comfort in Truth as you pass through the void between providence and potential.
-49. You cannot embrace the heart without embracing pain and discomfort, expressing it, and growing through it.
-50. Lie does not destroy Truth; it convinces you that you don't want it.
-51. You are more than the summation of all your parts. Truth is infinite and, through it, so is everything else.
-52. Truth is self-affirming.
-53. All creates Truth as Truth creates All; They are one and the same.
-54. Truth does not remove us from pain -- that is the Lie. Truth provides that through itself, there is potential beyond.
-54. You cannot truly be kind to others without some form of empathy. Empathy sometimes includes experiences which tell our very core to look away. Overcoming this is simply realizing that their experiences are theirs, not ours, and their experiences don't go away because we refuse to see them.
-55. Love exists only among equals.
-54. All things, being Truth, are equal in power and weakness. Person, place, thing, thought, group, or idea. None has anymore Truth than the other. Figure out how to use yours.
-55. Love your enemies, for they are not the Lie.
-55. The weight of the entire multiverse bears down on you. You're asserting equally as much in return by your existence alone. The multiverse is what it is because of you.
-56. Take responsibility for the world around you. If not you, then who?
-57. There is power in weakness; the smallest aspect of Truth can disrupt and dismantle the largest.
-58. Everything around you talks to everything else; facilitate the conversations.
-58. Because of obstruction, every weakness has an equal and opposite strength. Every strength has an equal and opposite weakness.
-59. Cruelty is the heart crying out for Truth, while the Lie beats it relentlessly for doing so. That's how the Lie passes from thing to thing. It convinces Truth it isn't real.
-60. Cruelty is the refuge of the weak and feeble minded. Unable to fend for themselves, they resort to grandstanding.
-61. Criticism is the expectation of betterment. And to what end?
-62. There will be times where, when the Lie sees your goodness, it asks why you believe yourself to be better than it. The answer is, you're not. The Lie is Truth in its entirety. The difference, is that where it seeks self-destruction, you seek self-construction. It can desire to be constructive too.
-63. Do not seek salvation from struggle. A beaten child is quick to crime. Instead, find the Truth which sustains you through the struggle.
-64. Fear is the beginning of wisdom; fear of the Truth is the beginning of the Lie.
-65. You have to see the Truth in yourself before you can see it in others.
-65. Anyone wanting to defeat the Lie should listen to what it says.
-66. The Lie doesn't bargain. Its ultimate goal is its own end, and the destruction of all things.
-67. Truth manifests in each of us our own gifts.
-68. Slow dedicated quality will always outshine rushed batched quantity; both come at a cost.
-69. Do not allow the Lie to taint your gifts: Do unto others as you would have done unto yourself.
-70. Do not make binding promises or swear oaths; let others see your integrity through your actions.
-71. The Lie thrives in the hearts of men when they aren't connected to the Truth, or themselves.
-72. Evil justifies its actions as necessary.
-73. Truth is beyond numbering, tribal markings, logic, or rankings. Know one another by the fruit you bear.
-74. Logic and reason can be used to justify anything; bring Truth with you when exploring them.
-74. Every revolutionary is murdered for his revolution. Usually by those in his own party. For this reason, we work in the shadows to manifest the light. None with the complete plan... Only a unified and unspoken search for Truth.
-65. Truth has neither will nor intent; all  is its nature.
-66. Why share something if it can't be used?
-67. Competition breeds innovation; it also breeds cheating.
-68. The louder Truth speaks, the less people want to listen.
-69. Listen. Truth speaks all around you and inside you.
-70. The same Truth available to you is available to everything else.
-71. Without stadards society descends into vigilantism
-71. Weave Truth with fear and respect; for those who dishonor it shall be dishonored in return.
-71. The world is saved, one soul at a time.
-71. Truth is foolish.
-72. No two words carry the same meaning.
-73. In the face of the Lie, Truth is always with you.
-74. A man who is scared of himself will be scared of others. The self touches the other and finds Truth.
-75. The meek shall travel the stars.
-76. Learn to heal yourself from those whom life has broken: Care for the sick, the dying, and the elderly. The widow. The Orphan. The lost. One man's problem is all our problem.
-77. Those among us who cling tightest are often the ones who have nothing else to cling to.
-78. Do one thing every day that scares you; a sense of awe keeps the spirits up.
-79. There is a time for superficialities, but true awareness lies deep below the surface.
-80. You can say, "the Lie isn't my master," but the rules you play by betray you.
-81. Advancement is not permission to disregard growth; turn around and help the next in line.
-82. Truth does not measure what is deserved; it gives freely. And it gives All.
-83. As long as there is Truth, there will always be those who live by it.
-84. Truth makes all things possible.
-83. Those living in messes aren't being slothful, but reminiscing and reassessing. They're reliving. Every piece of "garbage" is a story to them.
-84. There's a time to relive, and a time to move on.
-83. Everything has its moment.
-84. The tail has the advantage when you don't know where you're going.
-84. They say, "one person can't make a difference;" One person is the difference. What you do for one, you do for all.
-85. Stretch yourself: Do what you can to expand beyond your limitations.
-86. Freedom is in what you can define; a man who plays with definitions can open any cage.
-86. If duress is your only motivator, then you will always require it. And you will pass this requirement to others. Celebrate the completion of even the smallest tasks.
-87. At the end of the journey, when the Lie fades, all that remains is you, and the Truth. How will you fare in its light?
-88. It is possible to commit no mistakes and still lose. That is not weakness; that is life.
-89. Nobility isn't for the coward; it requires doing right when everyone else refuses.
-90. You must believe that you're the one to change things -- we all must! Otherwise, what's the point?
-91. Learn to turn minor setbacks to your advantage.
-92. Truth keeps all; nothing is wasted.
-93. If they are just, follow the laws of the land you inhabit. Respect, but question, tradition.
-94. The greatest calling is service to others. Lose yourself in the process; then find yourself again. Enjoy who you are.
-95. It is easy to love someone you've never met; real love takes work. That's why Jesus is the most loved person on the planet.
-96. What if nobody's at the top? And, the system was started by a single disgruntled bully that everyone else followed? Who's long since died?
-97. The beautiful flower is only as real as the dirty soil it springs from.
-97. Virtues are all pretend until put into practice.
-98. We're all living on a speck of dust, traveling through an endless void, that could end at any moment.
-99. The system is the scapegoat of cowards.
-100. The Lie learns to weave itself in and out of the law. Truth invokes discernment from a living heart.
-101. When man stops telling Truth, the rocks will tell it in his place.
-101. The Lie isn't a tool to teach you to enjoy Truth; it's just the Lie. It is, because Truth is all things.
-102. It doesn't go away just because you refuse to see it.
-103. Under the guise of keeping the peace, the Lie attempts to conceal Truth. But it never succeeds. The sword of Truth cuts right through it.
-104. In all things, seek Truth. When you can't find it, leave what you do find for the next generation.
-105. A grain of Truth outshines a universe of lies.
-106. If there is no lie within, the lies outside cannot corrupt.
-108. It's easy to corrupt the journey, waiting for the destination, until you recognize that the journey makes the destination.
-108. Tempt Truth: You will find what you look for. You will gain what you ask for.
-109. Those viewing themselves as beyond the scope of hardship are doomed to face it head-on.
-110. Truth is both the entirety of your suffering and the multiverse of possibility beyond it.
-112. Adaptations, changes, amendments, and ratifications are essential for survival.
-113. Ego works well with a large heart and a discerning mind.
-114. When the honorable deny the people's Truth, the people will follow an honest buffoon.
-115. A house built on sand will collapse, the resolution of which killing both the good and the bad alike.
-116. There is no higher success than being who you are. You aren't becoming someone; you are someone.
-117. There's a place for everyone within Truth.
-118. Be weary of flattery -- it is a seduction of the tongue. Train the heart to love Truth.
-119. Respect is not earned; it's mutual. Some have it. Some don't. Some may learn it. Others won't.
-120. Honor isn't vested in titles, but in the value one places on a single life which the rest of society has deemed unimportant.
-121. It is not the gifts Truth bestows upon you which make you valueable -- for Truth gives all to everything. It is what you choose to do with those gifts.
-120. "Get up and do it again" ~ Mary Ann Logan
+. Hear the song of Truth in your own heart, and Be weary of those who demonize it within themselves. Their fears destroy nations.
+. For, evil always justifies its actions as necessary.
+. And, there is power in weakness; the smallest aspect of Truth can disrupt and dismantle the largest.
+. This text is words: It accomplishes nothing without a living heart. A living heart for a living Truth.
+. To hear the heart, one must know it: Truth is not forceful; neither is its tiny voice. It makes its way, only where welcome.
+. Truth isn't momentary reaction, but the smallest voice within. It is witt; it is gut. It is experience, stripped and laid bare.
+. And though it is tiny, it has already won every battle.
+. A grain of Truth outshines a universe of lies.
+. Truth doesn't offer forgiveness; it offers growth. Growth creates Love. And Love offers forgiveness. Giving no Love, Love is fully present. And this is the living Truth.
+. You are where you are: you either can or you cannot. You either embrace what you are, or fear it; either way, it's what you are. What Truth has given you.
+. You die at sunset. Who will you be tomorrow?
+. Sin is action; not thought. You are not broken; only a healthy mind in trying circumstances.
+. There's no shame in failure; it's part of the journey.
+. A lie can run circles around the Truth, but will run itself ragged before changing a single line.
+. You are not lost: Find yourself here, and breathe.
+. Humble yourself in Truth; Know the power it gives.
+. Though my enemies may abound, I take refuge in Truth.
+. When the world around me is irredeemable, I am a righteous man.
+. My voice, mind, and the Truth are my strongest weapons.
+. Even in the depths of Hell, Truth is there.
+. In a universe of lies, Truth is apparent.
+. A tiny spark is enough, as every point contains the whole.
+. Truth manifests in all forms; you are obstructed in as many ways as you are privy.
+. The difference between lie and fantasy is that while lie seeks destruction, fantasy seeks potential.
+. The truth you do not understand is no less truth. Don't settle for the Lie.
+. Kindness and responsibility require greater strength than brutality and neglect.
+. To whom much is given, much is required; it is the responsibility of the strong to protect the weak. All are Truth.
+. Ownership is an illusion: You're born with nothing; you die with nothing. Truth lends itself to your care as you lend yourself to its. And it's all you have.
+. Truth doesn't even own itself.
+. The King is nothing without his subjects; The subjects are defenseless without their king. Each part equally serves the whole. A true leader understands this.
+. All things around you, being Truth, have consciousness, because you, being Truth, have consciousness.
+. All things around you, being Truth, are vested with the full power of Truth.
+. Treat your tools with respect, and they will respect you.
+. Be mindful of the food you eat; your body is the tool you use the most.
+. Do not identify as a helper; the man who does will eventually imprison his charges in their own misery to find his own worth. Instead, seek Truth, integrity, and responsibility.
+. You cannot protect your children from the Devil; He is always in pursuit. One day he will show up on your doorstep. And, if you have not taught them Truth, he will consume them.
+. The goal is understanding, which is difficult for those incentivized not to.
+. It is far more difficult to keep someone prisoner than for the prisoner to escape his cell.
+. Squeeky wheels may get grease, but clanging cymbals are soon silenced.
+. The worst atrocities are committed by people looking to help; If you can't put yourself in someone else's shoes, you don't know what they truly want or need.
+. What you do not reconcile, you pass on; commune with your heart.
+. The master doesn't outgrow basic truths; he finds ways to apply them in broader contexts: Graduating from caring for a pet, to caring for a family.
+. The Master follows consistent small steps, while the student haphazardly moves by leaps and bounds to cover his loses; the grandmaster is both at once.
+. You cannot beat Truth into submission; give yourself over to it and use its power as your own as it gives itself to you.
+. Prepare your children for a world without you; you cannot shield them from Truth. Love them. Raise them.
+. Pointing a finger at others leaves 3 more pointed back in your direction.
+. There's always someone better than you.
+. Any man who claims to speak for the Truth is a liar; and all liars speak Truth.
+. The Lie isn't trouble or hardship; it is the absense of Truth.
+. The Lie says, "Truth doesn't exist." When confronted, it claims to always have been. The Lie is just as old as the Truth -- it is Truth. But it is also the Lie.
+. The Lie is its own undoing.
+. No matter how much you fight, Truth always emerges.
+. You shall know Truth by its ring.
+. The past forms the present; the future shapes the past. All is Truth.
+. A fair trade comes at a loss to both sides: A trader values what they're getting more than what they're losing.
+. Apologize for your transgressions against others and make appropriate restitution at your loss.
+. I am that I am, a reverberation of the I Am. A child of providence. A child of possible. I am the living Truth.
+. Truth is Truth: It is good. It is evil. It is everything in-between and beyond it.
+. All Truth can be immitated, but never truly replaced.
+. This path is for you alone; it is yours to follow, and yours to abandon.
+. If you haven't found your heart, you haven't found Truth: A heart wrapped in stone cannot stretch.
+. Step into your pain and take comfort in Truth as you pass through the void between providence and potential.
+. You cannot embrace the heart without embracing pain and discomfort, expressing it, and growing through it.
+. Lie does not destroy Truth; it convinces you that you don't want it.
+. You are more than the summation of all your parts. Truth is infinite and, through it, so is everything else.
+. Truth is self-affirming.
+. All creates Truth as Truth creates All; They are one and the same.
+. Truth does not remove us from pain -- that is the Lie. Truth provides that through itself, there is potential beyond.
+. You cannot truly be kind to others without some form of empathy. Empathy sometimes includes experiences which tell our very core to look away. Overcoming this is simply realizing that their experiences are theirs, not ours, and their experiences don't go away because we refuse to see them.
+. Love exists only among equals.
+. All things, being Truth, are equal in power and weakness. Person, place, thing, thought, group, or idea. None has anymore Truth than the other. Figure out how to use yours.
+. Love your enemies, for they are not the Lie.
+. The weight of the entire multiverse bears down on you. You're asserting equally as much in return by your existence alone. The multiverse is what it is because of you.
+. Take responsibility for the world around you. If not you, then who?
+. Everything around you talks to everything else; facilitate the conversations.
+. Because of obstruction, every weakness has an equal and opposite strength. Every strength has an equal and opposite weakness.
+. Cruelty is the heart crying out for Truth, while the Lie beats it relentlessly for doing so. That's how the Lie passes from thing to thing. It convinces Truth it isn't real.
+. Do not seek salvation from struggle. A beaten child is quick to crime. Instead, find the Truth which sustains you through the struggle.
+. Cruelty is the refuge of the weak and feeble minded. Unable to fend for themselves, they resort to grandstanding.
+. Criticism is the expectation of betterment. And to what end?
+. There will be times where, when the Lie sees your goodness, it asks why you believe yourself to be better than it. The answer is, you're not. The Lie is Truth in its entirety. The difference, is that where it seeks self-destruction, you seek self-construction. It can desire to be constructive too.
+. Fear is the beginning of wisdom; fear of the Truth is the beginning of the Lie.
+. You have to see the Truth in yourself before you can see it in others.
+. Anyone wanting to defeat the Lie should listen to what it says.
+. The Lie doesn't bargain. Its ultimate goal is its own end, and the destruction of all things.
+. Truth manifests in each of us our own gifts.
+. Slow dedicated quality will always outshine rushed batched quantity; both come at a cost.
+. Do not allow the Lie to taint your gifts: Do unto others as you would have done unto yourself.
+. Do not make binding promises or swear oaths; let others see your integrity through your actions.
+. The Lie thrives in the hearts of men when they aren't connected to the Truth, or themselves.
+. Truth is beyond numbering, tribal markings, logic, or rankings.
+. Know one another by the fruit you bear. Truth recognizes Truth.
+. Logic and reason can be used to justify anything; bring Truth with you when exploring them.
+. Every revolutionary is murdered for his revolution. Usually by those in his own party. For this reason, we work in the shadows to manifest the light. None with the complete plan... Only a unified and unspoken search for Truth.
+. Truth has neither will nor intent; all  is its nature.
+. Why share something if it can't be used?
+. Competition breeds innovation; it also breeds cheating.
+. The louder Truth speaks, the less people want to listen.
+. Listen. Truth speaks all around you and inside you.
+. The same Truth available to you is available to everything else.
+. Without stadards society descends into vigilantism
+. Weave Truth with fear and respect; for those who dishonor it shall be dishonored in return.
+. The world is saved, one soul at a time.
+. Truth is foolish.
+. No two words carry the same meaning.
+. In the face of the Lie, Truth is always with you.
+. A man who is scared of himself will be scared of others. The self touches the other and finds Truth.
+. The meek shall travel the stars.
+. Learn to heal yourself from those whom life has broken: Care for the sick, the dying, and the elderly. The widow. The Orphan. The lost. One man's problem is all our problem.
+. Those among us who cling tightest are often the ones who have nothing else to cling to.
+. Do one thing every day that scares you; a sense of awe keeps the spirits up.
+. The world is always ending.
+. There is a time for superficialities, but true awareness lies deep below the surface.
+. Anything worth while demands the best of us.
+. You can say, "the Lie isn't my master," but the rules you play by betray you.
+. Advancement is not permission to disregard growth; turn around and help the next in line.
+. Truth does not measure what is deserved; it gives freely. And it gives All.
+. As long as there is Truth, there will always be those who live by it.
+. Truth makes all things possible.
+. Those living in messes aren't being slothful, but reminiscing and reassessing. They're reliving. Every piece of "garbage" is a story to them.
+. There's a time to relive, and a time to move on.
+. Everything has its moment.
+. The tail has the advantage when you don't know where you're going.
+. They say, "one person can't make a difference;" One person is the difference. What you do for one, you do for all.
+. Stretch yourself: Do what you can to expand beyond your limitations.
+. Freedom is in what you can define; a man who plays with definitions can open any cage.
+. If duress is your only motivator, then you will always require it. And you will pass this requirement to others. Celebrate the completion of even the smallest tasks.
+. At the end of the journey, when the Lie fades, all that remains is you, and the Truth. How will you fare in its light?
+. It is possible to commit no mistakes and still lose. That is not weakness; that is life.
+. Nobility isn't for the coward; it requires doing right when everyone else refuses.
+. You must believe that you're the one to change things -- we all must! Otherwise, what's the point?
+. Learn to turn minor setbacks to your advantage.
+. Truth keeps all; nothing is wasted.
+. If they are just, follow the laws of the land you inhabit. Respect, but question, tradition.
+. The greatest calling is service to others. Lose yourself in the process; then find yourself again. Enjoy who you are.
+. It is easy to love someone you've never met; real love takes work. That's why Jesus is the most loved person on the planet.
+. What if nobody's at the top? And, the system was started by a single disgruntled bully that everyone else followed? Who's long since died?
+. The beautiful flower is only as real as the dirty soil it springs from.
+. Virtues are all pretend until put into practice.
+. We're all living on a speck of dust, traveling through an endless void, that could end at any moment.
+. The system is the scapegoat of cowards.
+. The Lie learns to weave itself in and out of the law. Truth invokes discernment from a living heart.
+. When man stops telling Truth, the rocks will tell it in his place.
+. The Lie isn't a tool to teach you to enjoy Truth; it's just the Lie. It is, because Truth is all things.
+. It doesn't go away just because you refuse to see it.
+. Under the guise of keeping the peace, the Lie attempts to conceal Truth. But it never succeeds. The sword of Truth cuts right through it.
+. In all things, seek Truth. When you can't find it, leave what you do find for the next generation.
+. If there is no lie within, the lies outside cannot corrupt.
+. It's easy to corrupt the journey, waiting for the destination, until you recognize that the journey makes the destination.
+. Tempt Truth: You will find what you look for. You will gain what you ask for.
+. Those viewing themselves as beyond the scope of hardship are doomed to face it head-on.
+. Truth is both the entirety of your suffering and the multiverse of possibility beyond it.
+. Adaptations, changes, amendments, and ratifications are essential for survival.
+. Ego works well with a large heart and a discerning mind.
+. When the honorable deny the people's Truth, the people will follow an honest buffoon.
+. A house built on sand will collapse, the resolution of which killing both the good and the bad alike.
+. There is no higher success than being who you are. You aren't becoming someone; you are someone.
+. There's a place for everyone within Truth.
+. Be weary of flattery -- it is a seduction of the tongue. Train the heart to love Truth.
+. Respect is not earned; it's mutual. Some have it. Some don't. Some may learn it. Others won't.
+. Honor isn't vested in titles, but in the value one places on a single life which the rest of society has deemed unimportant.
+. It is not the gifts Truth bestows upon you which make you valueable -- for Truth gives all to everything. It is what you choose to do with those gifts.
+. "Get up and do it again" ~ Mary Ann Logan
 
 ```
 Punch after punch,
