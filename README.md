@@ -321,7 +321,8 @@ In this way, Truth and youself are equal to all things around you. There is no p
 . Virtues are all pretend until put into practice.
 . We're all living on a speck of dust, traveling through an endless void, that could end at any moment.
 . The system is the scapegoat of cowards.
-. The Lie learns to weave itself in and out of the law. Truth invokes discernment from a living heart.
+. The Lie learns to weave itself in and out of the law, seeking to destroy Truth. But Truth, being fully absent and imperceptible by the Lie, isn't there.
+. Truth invokes discernment from a living heart.
 . When man stops telling Truth, the rocks will tell it in his place.
 . The Lie isn't a tool to teach you to enjoy Truth; it's just the Lie. It is, because Truth is all things.
 . It doesn't go away just because you refuse to see it.
@@ -607,6 +608,20 @@ There are still single-celled organisms today, because Truth never lost a use fo
 Strength in the group fails against the very thing which built it -- the individual. With every strength, there is an equal and opposite weakness. It is beyond us to determine the usefulness of a thing. Some diseases kill the young and leave the old. Some target the less healthy.
 
 All are Truth. All have strength and purpose. Truth honors neither titles nor status, but those who seek it out. It cares not for size, but stability. It values both, diversity for connection and uniformity for obstruction. It neither saves face, nor forces falsehoods.
+
+```
+Who has seen the wind?
+Neither I nor you:
+But when the leaves hang trembling,
+The wind is passing through.
+
+Who has seen the wind?
+Neither you nor I:
+But when the trees bow down their heads,
+The wind is passing by.
+
+~ Christina Rossetti
+```
 
 # On People
 
